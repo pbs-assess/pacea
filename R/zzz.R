@@ -31,9 +31,53 @@
   }
 
   ns <- asNamespace(pkgname)
+
+  # Create aliases for pmfc_major objects based on their label column
   makeActiveBinding(
     "pmfc_major_4B",
     function() get("pmfc_major_1", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_3C",
+    function() get("pmfc_major_3", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_3D",
+    function() get("pmfc_major_4", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_5A",
+    function() get("pmfc_major_5", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_5B",
+    function() get("pmfc_major_6", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_5C",
+    function() get("pmfc_major_7", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_5D",
+    function() get("pmfc_major_8", envir = ns),
+    env = ns
+  )
+
+  makeActiveBinding(
+    "pmfc_major_5E",
+    function() get("pmfc_major_9", envir = ns),
     env = ns
   )
 }

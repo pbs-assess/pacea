@@ -1791,7 +1791,11 @@
 ##' (e.g., `pmfc_major_1`, `pmfc_major_8`). See `pmfc_major`
 ##' for list of IDs and the corresponding label or area name.
 ##'
-##' `pmfc_major_4B` is an alias for `pmfc_major_1`.
+##' Aliases are also available using the PMFC label designations:
+##' `pmfc_major_1` (alias `pmfc_major_4B`), `pmfc_major_3` (alias `pmfc_major_3C`),
+##' `pmfc_major_4` (alias `pmfc_major_3D`), `pmfc_major_5` (alias `pmfc_major_5A`),
+##' `pmfc_major_6` (alias `pmfc_major_5B`), `pmfc_major_7` (alias `pmfc_major_5C`),
+##' `pmfc_major_8` (alias `pmfc_major_5D`), and `pmfc_major_9` (alias `pmfc_major_5E`).
 ##'
 ##' @format An `sf` object containing polygon geometries
 ##'   in longitude/latitude coordinates (EPSG:4326).
@@ -1818,7 +1822,7 @@
 ##' plot(st_geometry(pmfc_major_1))
 ##' }
 ##'
-##' @aliases pmfc_major_1 pmfc_major_3 pmfc_major_4 pmfc_major_4B pmfc_major_5 pmfc_major_6 pmfc_major_7 pmfc_major_8 pmfc_major_9
+##' @aliases pmfc_major_1 pmfc_major_3 pmfc_major_4 pmfc_major_5 pmfc_major_6 pmfc_major_7 pmfc_major_8 pmfc_major_9 pmfc_major_4B pmfc_major_3C pmfc_major_3D pmfc_major_5A pmfc_major_5B pmfc_major_5C pmfc_major_5D pmfc_major_5E
 ##'
 "pmfc_major"
 
