@@ -29,4 +29,11 @@
       .pacea_env$tz_message_shown <- TRUE
     }
   }
+
+  ns <- asNamespace(pkgname)
+  makeActiveBinding(
+    "pmfc_major_4B",
+    function() get("pmfc_major_1", envir = ns),
+    env = ns
+  )
 }
