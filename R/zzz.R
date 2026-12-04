@@ -34,49 +34,49 @@
 
   # Create aliases for pmfc_major objects based on their label column
   makeActiveBinding(
-    "pmfc_major_4B",
+    "pmfc_major_4b",
     function() get("pmfc_major_1", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_3C",
+    "pmfc_major_3c",
     function() get("pmfc_major_3", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_3D",
+    "pmfc_major_3d",
     function() get("pmfc_major_4", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_5A",
+    "pmfc_major_5a",
     function() get("pmfc_major_5", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_5B",
+    "pmfc_major_5b",
     function() get("pmfc_major_6", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_5C",
+    "pmfc_major_5c",
     function() get("pmfc_major_7", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_5D",
+    "pmfc_major_5d",
     function() get("pmfc_major_8", envir = ns),
     env = ns
   )
 
   makeActiveBinding(
-    "pmfc_major_5E",
+    "pmfc_major_5e",
     function() get("pmfc_major_9", envir = ns),
     env = ns
   )

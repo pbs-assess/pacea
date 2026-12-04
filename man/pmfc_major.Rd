@@ -11,14 +11,14 @@
 \alias{pmfc_major_7}
 \alias{pmfc_major_8}
 \alias{pmfc_major_9}
-\alias{pmfc_major_4B}
-\alias{pmfc_major_3C}
-\alias{pmfc_major_3D}
-\alias{pmfc_major_5A}
-\alias{pmfc_major_5B}
-\alias{pmfc_major_5C}
-\alias{pmfc_major_5D}
-\alias{pmfc_major_5E}
+\alias{pmfc_major_4b}
+\alias{pmfc_major_3c}
+\alias{pmfc_major_3d}
+\alias{pmfc_major_5a}
+\alias{pmfc_major_5b}
+\alias{pmfc_major_5c}
+\alias{pmfc_major_5d}
+\alias{pmfc_major_5e}
 \title{Pacific Marine Fisheries Commission Major Areas}
 \format{
 An \code{sf} object containing polygon geometries
@@ -55,10 +55,10 @@ objects named according to their polygon IDs
 for list of IDs and the corresponding label or area name.
 
 Aliases are also available using the PMFC label designations:
-\code{pmfc_major_1} (alias \code{pmfc_major_4B}), \code{pmfc_major_3} (alias \code{pmfc_major_3C}),
-\code{pmfc_major_4} (alias \code{pmfc_major_3D}), \code{pmfc_major_5} (alias \code{pmfc_major_5A}),
-\code{pmfc_major_6} (alias \code{pmfc_major_5B}), \code{pmfc_major_7} (alias \code{pmfc_major_5C}),
-\code{pmfc_major_8} (alias \code{pmfc_major_5D}), and \code{pmfc_major_9} (alias \code{pmfc_major_5E}).
+\code{pmfc_major_1} (alias \code{pmfc_major_4b}), \code{pmfc_major_3} (alias \code{pmfc_major_3c}),
+\code{pmfc_major_4} (alias \code{pmfc_major_3d}), \code{pmfc_major_5} (alias \code{pmfc_major_5a}),
+\code{pmfc_major_6} (alias \code{pmfc_major_5b}), \code{pmfc_major_7} (alias \code{pmfc_major_5c}),
+\code{pmfc_major_8} (alias \code{pmfc_major_5d}), and \code{pmfc_major_9} (alias \code{pmfc_major_5e}).
 }
 \examples{
 \dontrun{
