@@ -2,6 +2,10 @@
 # Canada Pacific EEZ shapefile from 'PBSdata'
 #  NOTE: PBSdata shapefiles are of class PolySet - requires 'maptools' to convert 
 #        from PolySet to sf object, which is being retired in 2023
+#
+# NOTE: The pacea_area class is added to bc_eez and bccm_eez_poly in
+# data-raw/add-pacea-area-class.R. If you rerun this file, remember to run
+# the relevant part of add-pacea-area-class.R to add the pacea_area class back.
 
 library(rnaturalearth)
 library(PBSdata)

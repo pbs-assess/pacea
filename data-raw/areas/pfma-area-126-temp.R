@@ -1,5 +1,9 @@
 # Create Area 126 sf polygon to test various functions (before making all areas
 # in a consistent format)
+#
+# NOTE: The pacea_area class is added to pfma_area_126_temp in
+# data-raw/add-pacea-area-class.R. If you rerun this file, remember to run
+# the relevant part of add-pacea-area-class.R to add the pacea_area class back.
 
 load_all()
 

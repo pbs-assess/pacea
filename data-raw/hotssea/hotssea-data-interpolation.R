@@ -6,6 +6,10 @@
 # Fields are therefore processed accounting for varying depth level spans.
 
 # Run this from the data-raw/hotssea/ directory
+#
+# NOTE: The pacea_area class is added to hotssea_poly and bccm_hotssea_poly in
+# data-raw/add-pacea-area-class.R. If you rerun this file, remember to run
+# the relevant part of add-pacea-area-class.R to add the pacea_area class back.
 
 # Filenames that we save to (as .rds in pacea-data/) do need to match what we're calling them in pacea, but can have
 #  version number at the end. So must be in hotssea_data object. And want them

@@ -1,4 +1,9 @@
 # create mask layers of roms bccm, eez, and bc coast data
+#
+# NOTE: The pacea_area class is added to inshore_poly and offshore_poly in
+# data-raw/add-pacea-area-class.R. If you rerun this file, remember to run
+# the relevant part of add-pacea-area-class.R to add the pacea_area class back.
+
 library(devtools)
 library(sf)
 library(ncdf4)
