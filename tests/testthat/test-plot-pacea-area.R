@@ -36,6 +36,6 @@ test_that("plot.pacea_area requires pacea_area object", {
 test_that("plot.pacea_area works with custom axis labels", {
   expect_no_error(plot(pmfc_major_4b,
                        restrict_plot = TRUE,
-                       x_axis_labels = c(-125, -120),
+                       x_axis_labels = c(-128, -125, -122),
                        y_axis_labels = c(48, 50, 52)))
 })
