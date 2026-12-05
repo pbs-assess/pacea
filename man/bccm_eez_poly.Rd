@@ -18,13 +18,13 @@ A simple features polygon dataframe.
 \item{bccm_hotssea_poly}{combined full BCCM and HOTSSea domains}
 }
 
-An object of class \code{sf} (inherits from \code{data.frame}) with 1 rows and 1 columns.
+An object of class \code{pacea_area} (inherits from \code{sf}, \code{data.frame}) with 1 rows and 1 columns.
 
-An object of class \code{sf} (inherits from \code{data.frame}) with 1 rows and 1 columns.
+An object of class \code{pacea_area} (inherits from \code{sf}, \code{data.frame}) with 1 rows and 1 columns.
 
-An object of class \code{sf} (inherits from \code{data.frame}) with 1 rows and 1 columns.
+An object of class \code{pacea_area} (inherits from \code{sf}, \code{data.frame}) with 1 rows and 1 columns.
 
-An object of class \code{sf} (inherits from \code{data.frame}) with 1 rows and 1 columns.
+An object of class \code{pacea_area} (inherits from \code{sf}, \code{data.frame}) with 1 rows and 1 columns.
 }
 \source{
 Generated from running \code{data-raw/grids/make-mask-layer.R},

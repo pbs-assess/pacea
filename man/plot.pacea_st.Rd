@@ -59,6 +59,11 @@ outputs, OISST values (TODO no, but should work for the grid26 mapped values), o
 Gives a quick visualization of data, specifying month(s) and year(s). For
 more options and configurable plots see vignette.
 }
+\details{
+For \code{pacea_area} objects, this function visualises the boundaries
+of spatial areas with optional coastline, EEZ layers and labelling of area
+when appropriate.
+}
 \examples{
 \dontrun{
 pdata <- bccm_surface_temperature()

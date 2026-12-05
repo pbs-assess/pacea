@@ -77,6 +77,11 @@ plot of the spatial data to the current device (returns nothing)
 Gets called from \code{pacea_oisst_anomalies_list()}, which uses the newer format
 of climatology and anomalies TODO. Ensure consistent.
 }
+\details{
+For \code{pacea_area} objects, this function visualises the boundaries
+of spatial areas with optional coastline, EEZ layers and labelling of area
+when appropriate.
+}
 \examples{
 \dontrun{
 anom_data <- calc_anom(oisst_7day)
