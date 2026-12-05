@@ -153,7 +153,8 @@ other_area_objects <- c(
   "hotssea_poly",
   "inshore_poly",
   "offshore_poly",
-  "pfma_area_126_temp"
+  "pfma_area_126_temp",
+  "sasquatch"
 )
 
 for(obj_name in other_area_objects) {
