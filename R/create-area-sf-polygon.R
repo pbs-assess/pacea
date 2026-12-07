@@ -14,7 +14,7 @@
 ##' to make a polygon.
 ##' @return sf polygon object using co-ordinate reference system WGS84 (4326).
 ##' @export
-##' @author Andrew Edwards
+##' @author Andrew Edwards and Claude Code
 ##' @examples
 ##' \dontrun{
 ##' pfma_area_126_lat_lon_matrix <-
@@ -34,7 +34,6 @@
 ##' }
 ##'
 create_area_sf_polygon <- function(data){
-
   if("tbl_df" %in% class(data)){
     stopifnot("lon" %in% names(data) & "lat" %in% names(data))
 

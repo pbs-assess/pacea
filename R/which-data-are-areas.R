@@ -1,10 +1,12 @@
-##' Which data objects are spatial areas (sf polygon objects)?
+##' Which data objects are spatial areas (sf polygon objects), excluding
+##' individual PMFC major and minor areas?
 ##'
 ##' This function identifies which data objects are sf (simple features)
 ##' objects with POLYGON or MULTIPOLYGON geometries. Useful for discovering
 ##' available spatial area data in the package, and automatically listing them
 ##' in the `spatial_areas.Rmd` vignette. Make sure to use `load_all()` when
-##' developing.
+##' developing. Though maybe not needed so much now as we have explicitly added
+##' the `pacea_area` class now. Used in the `spatial_areas` vignette.
 ##'
 ##' @param ignore Character vector of object names to ignore in the results.
 ##'   Default ignores `c("bc_coast", "grid26", "grid26_depth")` as these are
@@ -49,5 +51,9 @@ which_data_are_areas <- function(ignore = c("bc_coast",
     polygon_objects <- polygon_objects[!(polygon_objects %in% ignore)]
   }
 
-  invisible(polygon_objects)
+  # Filter out all pmfc_major and pmfc_minor objects (including variants like pmfc_major_*)
+  polygon_objects <-
+    polygon_objects[!grepl("^pmfc_(major|minor)", polygon_objects)]
+
+  polygon_objects
 }

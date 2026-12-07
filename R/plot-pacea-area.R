@@ -7,6 +7,8 @@
 #' @param add_label logical. Should area labels be plotted? If TRUE and the
 #'   object has `label`, `X`, and `Y` columns, labels will be placed at the
 #'   specified coordinates. Default is TRUE.
+#' @param main character. Optional title for the plot. Default is NULL
+#'   (no title).
 #'
 #' @examples
 #' \dontrun{
@@ -28,6 +30,7 @@ plot.pacea_area <- function(x,
                             x_axis_labels = NULL,
                             y_axis_labels = NULL,
                             add_label = TRUE,
+                            main = NULL,
                             ...){
 
   stopifnot("'x' must be a 'pacea_area' object" = inherits(x, "pacea_area"))
@@ -69,7 +72,7 @@ plot.pacea_area <- function(x,
             fill = NA,
             colour = area_outline_col,
             linewidth = area_outline_linewidth) +
-    labs() + xlab(NULL) + ylab(NULL)
+    labs(title = main) + xlab(NULL) + ylab(NULL)
 
   # Add labels if requested and available
   if(add_label && "label" %in% colnames(x)){
@@ -107,5 +110,5 @@ plot.pacea_area <- function(x,
     }
   }
 
-  suppressWarnings(print(tplot))
+  tplot
 }

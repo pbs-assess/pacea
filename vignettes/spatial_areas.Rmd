@@ -43,36 +43,65 @@ library(knitr)
 
 ## Spatial areas available in pacea, and how to create your own
 
-We have some spatial areas saved in
-pacea, technically as sf (spatial features) polygon or
-multipolygon data objects. We hope to include many fisheries management areas soon, as being
-discussed in our [GitHub Issue](https://github.com/pbs-assess/pacea/issues/8). 
+We have many spatial areas, such as fisheries management areas, saved in
+pacea. They have class `pacea_area` to enable customised plotting, and they are
+also sf (spatial features) polygon or
+multipolygon data objects, such that functions from the sf package can be used
+on them. 
 
-We first show how these can be used, and then show how to create your own custom
+We first show summarise the areas, briefly show how they can be used, plot them, and then show how to create your own custom
 areas using our helper functions.
 
 ## Current areas
 
-The current areas are:
+Pacific Marine Fisheries Commission (PMFC) major areas in BC waters are saved together
+as `pmfc_major`, and then each one as `pmfc_major_*`. However, the areas each
+have two names (both of which can be used in pacea). These are summarised in the
+following table
+(see `?pmfc_major` for details), with the first column giving the names used in
+DFO groundfish stock assessments, such as in Figure 2 of [DFO, 2011](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/344239.pdf)
 
-```{r, which_areas, echo = FALSE}
-areas_in_pacea <- which_data_are_areas()
+|PMFC major area          |Alternate name
+|:------------------|:----------------------|
+| pmfc_major_3c | pmfc_major_3 |
+| pmfc_major_3d | pmfc_major_4 |
+| pmfc_major_4b | pmfc_major_1 | 
+| pmfc_major_5a | pmfc_major_5 |
+| pmfc_major_5b | pmfc_major_6 |
+| pmfc_major_5c | pmfc_major_7 |
+| pmfc_major_5d | pmfc_major_8 |
+| pmfc_major_5e | pmfc_major_9 |
+
+```{r, plot_major, fig.height = 6, fig.width = 6}
+plot(pmfc_major,
+     main = "PMFC major areas")
 ```
 
-```{r, areas_table, echo = FALSE}
-# Create table
-areas_table <- tibble::tibble(
-  `Area name` = areas_in_pacea,
-  Description = sapply(areas_in_pacea, 
-                       get_rd_title)
-)
+PMFC minor areas are also included as `pmfc_minor_*` where `*` can be the
+numbers 1-9, 11-21, 23-29, 31, 34, and 35. 
 
-knitr::kable(areas_table)
+```{r, plot_minor, fig.height = 6, fig.width = 6}
+plot(pmfc_minor,
+     main = "PMFC minor areas")
 ```
+
+General miscellaneous areas are (see individual help files for details and
+acronym definitions):
+
+|Area name          |Description                                                        |
+|:------------------|:---------------------------------------------------------|
+|bc_eez             |BC Exclusive Economic Zone (EEZ)                 |
+|bccm_eez_poly      |Polygons masking BCCM and EEZ  for BC waters     |
+|bccm_hotssea_poly  |Combined full BCCM and HOTSSea domains           |
+|hotssea_poly       |HOTSSea domain                                   |
+|inshore_poly       |Inshore (continental shelf) region of bccm_eez_poly |
+|offshore_poly      |Offshore (deep seafloor) region of bccm_eez_poly    |
+|pfma_area_126_temp |Temporary PFMA Area 126 sf object for testing area options in code |
+|sasquatch          |Sasquatch sf object for testing area options in code              
 
 See the respective help files for details. We plot each of these areas later,
 but use one of them to explain plotting options.
-(Developers - see the hidden code here to check for new areas).
+(Developers - see the `areas_table` code later and hidden code here to check for new areas).
 ```{r, plot_areas, fig.height = 6, fig.width = 6, echo = FALSE, eval = FALSE}
 # Look at these manually to check they are actually areas. 
 # For any new ones that are not, just add them to the `ignore` 
@@ -85,6 +114,9 @@ for(area_name in areas_in_pacea) {
        main = area_name)
 }
 ```
+
+We hope to include further fisheries management areas soon, as being
+discussed in our [GitHub Issue](https://github.com/pbs-assess/pacea/issues/8). 
 
 ## Using areas
 
@@ -189,23 +221,34 @@ For making consequent indices, e.g. the average monthly temperature over the
 area, see `calculate_anomalies(oisst_month, area = sasquatch)` in the 
 [Ecosystem Summary Heatmaps vignette](https://pbs-assess.github.io/pacea/vignettes/ecosystem_summary_heatmaps.html).
 
-## Plots of each area
+## Plots of remaining areas
 
-The easiest way to see an area is to plot its outline over some OISST data
-(because the scale of the map will be automatically suitable and the coastline
-is included), such as for
-Pacific Fisheries Management Area 126:
-```{r, plotareas}
-plot(oisst_month,
-     area_outline = pfma_area_126_temp)
+Plotting an area uses our customised plotting function `plot.pacea_area()`,
+because each area has the class `pacea_area`. 
+All the areas not already plotted are:
+
+```{r, which_areas, echo = FALSE, eval = FALSE}
+areas_in_pacea <- which_data_are_areas()
+# Create table, not needed now as doing manually above
+areas_table <- tibble::tibble(
+  `Area name` = areas_in_pacea,
+  Description = sapply(areas_in_pacea, 
+                       get_rd_title)
+)
+
+# Doing manually above to tweak a few things. 
+knitr::kable(areas_table)
 ```
-All the areas from the table at the top are:
-```{r, plotareas2}
-for(i in 1:nrow(areas_table)){
-  print(areas_table$`Area name`[i])
-  plot(oisst_month,
-                    area_outline = get(areas_table$`Area name`[i]))
-}
+
+```{r, plotareas2, fig.width = 14, fig.height = 7}
+areas_in_pacea <- which_data_are_areas()  # ignores pmfc areas, and a few more
+plot_list <- lapply(1:length(areas_in_pacea),
+                    function(i){
+                      plot(get(areas_in_pacea[i]),
+                           main = areas_in_pacea[i])
+                    })
+
+cowplot::plot_grid(plotlist = plot_list, ncol = 4, nrow = 2)
 ```
 
 ## Create your own customised area
