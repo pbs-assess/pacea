@@ -2,7 +2,8 @@
 % Please edit documentation in R/which-data-are-areas.R
 \name{which_data_are_areas}
 \alias{which_data_are_areas}
-\title{Which data objects are spatial areas (sf polygon objects)?}
+\title{Which data objects are spatial areas (sf polygon objects), excluding
+individual PMFC major and minor areas?}
 \usage{
 which_data_are_areas(
   ignore = c("bc_coast", "grid26", "grid26_depth", "roms_cave")
@@ -23,7 +24,8 @@ This function identifies which data objects are sf (simple features)
 objects with POLYGON or MULTIPOLYGON geometries. Useful for discovering
 available spatial area data in the package, and automatically listing them
 in the \code{spatial_areas.Rmd} vignette. Make sure to use \code{load_all()} when
-developing.
+developing. Though maybe not needed so much now as we have explicitly added
+the \code{pacea_area} class now. Used in the \code{spatial_areas} vignette.
 }
 \examples{
 \dontrun{

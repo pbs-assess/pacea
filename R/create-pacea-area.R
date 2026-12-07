@@ -1,18 +1,16 @@
-##' Create an sf polygon object for an area described by lon and lat values
+##' Create a pacea_area object from an area described by lon and lat values
 ##'
 ##' The spatial data can be easily indexed using sf (spatial features) objects. This function
-##' converts a data.frame with columns `lat` and `lon` into a an sf
-##' polygon, with the required lat-lon WGS 84 projection (4326).
-##' Users should plot the resulting object to make sure it looks
-##' correct.
+##' converts a data.frame with columns `lat` and `lon`, or a matrix, into a pacea_area
+##' object (an sf polygon with WGS 84 projection).
+##' Users should plot the resulting object to make sure it looks correct.
 ##'
 ##' @param data a 2-column matrix with longitude in the first column and
 ##' latitude in the second, or a data.frame with named columns `lat` and `lon`,
-##' representing a
-##' polygon (continuous outline, no doughnuts/teacups with holes in). If it does not
-##' create an enclosed polygon then the first point is then repeated at the end
+##' representing a polygon (continuous outline, no doughnuts/teacups with holes in).
+##' If it does not create an enclosed polygon then the first point is repeated at the end
 ##' to make a polygon.
-##' @return sf polygon object using co-ordinate reference system WGS84 (4326).
+##' @return A pacea_area object (sf polygon) using co-ordinate reference system WGS84 (4326).
 ##' @export
 ##' @author Andrew Edwards and Claude Code
 ##' @examples
@@ -21,7 +19,7 @@
 ##'   matrix(c(-127.1506, -128.2331, -129.3492, -127.9167, -127.1847, -126.8200, -127.1506,
 ##'     49.85766, 49.00000, 48.99991, 50.11915, 50.40183, 50.24466, 49.85766),
 ##'     ncol = 2)
-##' pfma_area_126_from_scratch <- create_area_sf_polygon(pfma_area_126_lat_lon_matrix)
+##' pfma_area_126_from_scratch <- create_pacea_area(pfma_area_126_lat_lon_matrix)
 ##' plot(pfma_area_126_from_scratch)    # just draws the polygon of the area
 ##' # Plot the latest OISST data plus draw the polygon of the area
 ##' p <- plot(oisst_month)
@@ -33,7 +31,7 @@
 ##' # TODO add area to plot.pacea_oi
 ##' }
 ##'
-create_area_sf_polygon <- function(data){
+create_pacea_area <- function(data){
   if("tbl_df" %in% class(data)){
     stopifnot("lon" %in% names(data) & "lat" %in% names(data))
 
@@ -63,6 +61,9 @@ create_area_sf_polygon <- function(data){
   area_polygon <- sf::st_sfc(sf::st_polygon(area_as_list_of_matrix),
                              crs = 4326) %>%
     sf::st_as_sf()
+
+  # Add pacea_area class
+  class(area_polygon) <- c("pacea_area", class(area_polygon))
 
   area_polygon
 }

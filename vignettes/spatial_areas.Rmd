@@ -77,8 +77,10 @@ plot(pmfc_major,
      main = "PMFC major areas")
 ```
 
-PMFC minor areas are also included as `pmfc_minor_*` where `*` can be the
-numbers 1-9, 11-21, 23-29, 31, 34, and 35. 
+PMFC minor areas are also included as `pmfc_minor_*` where `*` can be any of the
+the 30
+numbers 1-9, 11-21, 23-29, 31, 34, and 35. See the object `pmfc_minor` for the
+labels that get used for the plots, and the more descriptive name of each area.
 
 ```{r, plot_minor, fig.height = 6, fig.width = 6}
 plot(pmfc_minor,
@@ -253,8 +255,8 @@ cowplot::plot_grid(plotlist = plot_list, ncol = 4, nrow = 2)
 
 ## Create your own customised area
 
-You can create your own area (as an sf object) from a matrix or tibble of latitude
-and longitude values, using our `create_area_sf_polygon()` function. If the
+You can create your own pacea_area object from a matrix or tibble of latitude
+and longitude values, using our `create_pacea_area()` function. If the
 first and last rows are different then the function repeats the first row as the
 last to make an enclosed polygon. Using a matrix or tibble gives the same result:
 ```{r, myarea}
@@ -262,14 +264,17 @@ my_area_matrix <- matrix(c(-130, -132, -130, -128,
                            48, 50, 52, 50),
                          ncol = 2)
 my_area_matrix
-my_area_1 <- create_area_sf_polygon(my_area_matrix)
+my_area_1 <- create_pacea_area(my_area_matrix)
 my_area_1
 
 my_area_tibble <- tibble::tibble(
   lon = c(-130, -132, -130, -128),
   lat = c(48, 50, 52, 50))
 my_area_tibble
-my_area_2 <- create_area_sf_polygon(my_area_tibble)
+my_area_2 <- create_pacea_area(my_area_tibble)
+
 expect_equal(my_area_1,
-             my_area_2)
+             my_area_2)   # They are identical
+
+plot(my_area_1)
 ```

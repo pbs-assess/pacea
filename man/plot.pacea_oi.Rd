@@ -16,6 +16,7 @@
   x_axis_labels = NULL,
   y_axis_labels = NULL,
   add_label = TRUE,
+  main = NULL,
   ...
 )
 
@@ -65,6 +66,9 @@ is TRUE. If NULL, automatically hides overlapping labels.}
 \item{add_label}{logical. Should area labels be plotted? If TRUE and the
 object has \code{label}, \code{X}, and \code{Y} columns, labels will be placed at the
 specified coordinates. Default is TRUE.}
+
+\item{main}{character. Optional title for the plot. Default is NULL
+(no title).}
 
 \item{...}{other arguments to be passed on, but not currently used (\code{?ggplot}
 says the same thing); this should remove a R-CMD-check warning.}

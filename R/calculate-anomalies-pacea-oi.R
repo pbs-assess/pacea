@@ -50,7 +50,7 @@ calculate_anomalies.pacea_oi <- function(data,                # TODO only for
     data_for_area <- data
   } else {
     if(!("sf" %in% class(area))){
-      stop("`area` needs to be an sf object; use `create_area_sf_polygon()` to properly create your area")
+      stop("`area` needs to be an sf object; use `create_pacea_area()` to properly create your area")
     }
 
     data_for_area <- data[area, ]

@@ -18,7 +18,7 @@ Developers: for some general tips for writing good bullets see https://style.tid
 	* `spatial_areas` - details of spatial areas in pacea and how to easily
 		extract values (such as from OISST and BCCM values) restricted to an
 		area with new `restrict_to_area()` and make plots; create your own area
-		with new `create_area_sf_polygon()`. 
+		with new `create_area_sf_polygon()`.
 	* `ecosystem_summary_heatmaps` - how to produce customisable ecosystem
       summary figures in a heatmap style, tailored to your species and area of
       interest. 
