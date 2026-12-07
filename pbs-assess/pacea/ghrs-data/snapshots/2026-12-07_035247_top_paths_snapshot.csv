@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/pbs-assess/pacea,94,25
+/pbs-assess/pacea/tree/main,33,5
+/pbs-assess/pacea/tree/dev-andy,19,1
+/pbs-assess/pacea/pulls,13,13
+/pbs-assess/pacea/network,13,2
+/pbs-assess/pacea/issues,11,3
+/pbs-assess/pacea/tree/main/vignettes,10,3
+/pbs-assess/PACea,7,6
+/pbs-assess/pacea/actions/workflows/R-CMD-check.yaml,7,1
+/pbs-assess/pacea/forks,6,6
