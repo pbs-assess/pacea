@@ -36,7 +36,7 @@
 ##'   neutral anomalies (between -0.5 and 0.5) when `neutral_oni_one_colour = TRUE`.
 ##'   Default is "grey60".
 ##' @param heatmap_colours numeric vector of colours to use for the heatmap.
-##'   Default is `pals::ocean.balance(20)[2:19]`, which provides 18 colours.
+##'   Default is `pals::ocean.balance(20)[3:18]`, which provides 16 colours.
 ##'   When `neutral_oni_one_colour = TRUE`, must have an even number of colours.
 ##' @param digits numeric number of decimal places to give for digits within the squares
 ##' @param text_size numeric; size of text displayed in heatmap boxes (default: 3.5)
@@ -99,7 +99,7 @@ plot_pacea_index_monthly_heatmap <- function(pacea_index_obj,
                                              neutral_oni_colour = "grey60",
                                              angle_year_labels = TRUE,
                                              heatmap_colours =
-                                               pals::ocean.balance(20)[2:19],
+                                               pals::ocean.balance(20)[3:18],
                                              digits = 1,
                                              text_size = 3.5){
 
@@ -190,7 +190,7 @@ plot_pacea_index_monthly_heatmap <- function(pacea_index_obj,
     if(n_colours %% 2 != 0){
       stop("When neutral_oni_one_colour = TRUE, heatmap_colours must have an even number of colours. ",
            "The palette you provided has ", n_colours, " colours. ",
-           "Please use a palette with an even number of colours (e.g., pals::ocean.balance(20)[2:19] has 18 colours).")
+           "Please use a palette with an even number of colours (e.g., pals::ocean.balance(20)[3:18] has 16 colours).")
     }
 
     # Custom scale with specified colour for ±0.5, but same colours as the original palette outside that range

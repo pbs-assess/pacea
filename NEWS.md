@@ -5,9 +5,13 @@ Developers: for some general tips for writing good bullets see https://style.tid
 
 ## Updates by date
 
-* 2026-12-08 Add `plot.pacea_area()` plotting function, make all spatial area objects of class
-`pacea_area`, replace `create_area_sf_polygon()` with `create_pacea_area()`, and
-improve and simplify the spatial-areas vignette.
+* 2026-12-08 Add `plot.pacea_area()` plotting function; make all spatial area objects of class
+`pacea_area`; replace `create_area_sf_polygon()` with `create_pacea_area()`;
+improve and simplify the spatial-areas vignette. Updated coastwide indices: `ao`, `mei`, `oni`, `pdo`, and `soi`,
+  and rerun `ecosystem_summary_heatmaps` and `indices` vignettes, and main README to see new
+  record-breaking oni value. For heatmap style plots, change default back to
+  `pals::ocean.balance(20)[3:18]` so that values show up on the darkest colours
+  (for 2:19 they do not).
 
 * 2026-11-06 Updated coastwide indices: `ao`, `mei`, `oni`, `pdo`, and `soi`,
   and rerun `ecosystem_summary_heatmaps` vignette to see new oni value.

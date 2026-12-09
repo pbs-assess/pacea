@@ -45,7 +45,7 @@
 ##'   for non-count plots. If any plotted values are outside of `scale_limits`
 ##'   then they are coloured grey.
 ##' @param heatmap_colours numeric vector of colours to use for the heatmap.
-##'   Default is `pals::ocean.balance(20)[2:19]`, which provides 18 colours.
+##'   Default is `pals::ocean.balance(20)[3:18]`, which provides 16 colours.
 ##' @param text_size numeric; size of text displayed in heatmap boxes (default: 3.5)
 ##' @param digits numeric number of decimal places to show for text values
 ##' @inherit plot_indices
@@ -73,7 +73,7 @@ plot.pacea_buoy_anomalies_list <- function(pacea_buoy_anomalies_list,
                                            require_requested_months = NULL,
                                            angle_year_labels = TRUE,
                                            scale_limits = NULL,
-                                           heatmap_colours = pals::ocean.balance(20)[2:19],
+                                           heatmap_colours = pals::ocean.balance(20)[3:18],
                                            text_size = 3.5,
                                            digits = 1){
                                            # number_shades = 16){ see below

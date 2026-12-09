@@ -19,7 +19,7 @@ plot_indices(
   angle_year_labels = TRUE,
   gap_after = NULL,
   gap_size = 0.2,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   flip = NULL,
   shift = NULL,
   shift_years = NULL,
@@ -40,7 +40,7 @@ plot_pacea_index_monthly_heatmap(
   neutral_oni_one_colour = FALSE,
   neutral_oni_colour = "grey60",
   angle_year_labels = TRUE,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   digits = 1,
   text_size = 3.5
 )
@@ -56,7 +56,7 @@ plot_pacea_oisst_anomalies_heatmap_style(
   return_results = FALSE,
   scale_limits = NULL,
   angle_year_labels = TRUE,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   text_size = 3.5,
   digits = 1
 )
@@ -101,7 +101,7 @@ Multiple indices can be specified: \code{gap_after = c("index1", "index2")}.}
 (default 0.2, roughly 1/5 of the box height).}
 
 \item{heatmap_colours}{numeric vector of colours to use for the heatmap.
-Default is \code{pals::ocean.balance(20)[2:19]}, which provides 18 colours.}
+Default is \code{pals::ocean.balance(20)[3:18]}, which provides 16 colours.}
 
 \item{flip}{character vector (or NULL, the default) of index names. This is
 for a stock-specific summary, when the first index represents, say,

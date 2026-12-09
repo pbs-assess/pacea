@@ -21,7 +21,7 @@
   require_requested_months = NULL,
   angle_year_labels = TRUE,
   scale_limits = NULL,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   text_size = 3.5,
   digits = 1
 )
@@ -39,7 +39,7 @@ plot_pacea_buoy_anomalies_single(
   return_results = FALSE,
   angle_year_labels = TRUE,
   scale_limits = NULL,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   text_size = 3.5,
   digits = 1
 )
@@ -54,7 +54,7 @@ plot_pacea_indices(
   return_results = FALSE,
   require_requested_months = NULL,
   scale_limits = NULL,
-  heatmap_colours = pals::ocean.balance(20)[2:19],
+  heatmap_colours = pals::ocean.balance(20)[3:18],
   text_size = 3.5,
   digits = 1
 )
@@ -115,7 +115,7 @@ for non-count plots. If any plotted values are outside of \code{scale_limits}
 then they are coloured grey.}
 
 \item{heatmap_colours}{numeric vector of colours to use for the heatmap.
-Default is \code{pals::ocean.balance(20)[2:19]}, which provides 18 colours.}
+Default is \code{pals::ocean.balance(20)[3:18]}, which provides 16 colours.}
 
 \item{text_size}{numeric; size of text displayed in heatmap boxes (default: 3.5)}
 

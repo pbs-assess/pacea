@@ -32,7 +32,7 @@
 ##' @param gap_size numeric value controlling the size of the gaps in cm
 ##'   (default 0.2, roughly 1/5 of the box height).
 ##' @param heatmap_colours numeric vector of colours to use for the heatmap.
-##'   Default is `pals::ocean.balance(20)[2:19]`, which provides 18 colours.
+##'   Default is `pals::ocean.balance(20)[3:18]`, which provides 16 colours.
 ##' @param flip character vector (or NULL, the default) of index names. This is
 ##'   for a stock-specific summary, when the first index represents, say,
 ##'   recruitment of the stock of interest. The remaining indices are thought to
@@ -90,7 +90,7 @@ plot_indices <- function(...,
                          angle_year_labels = TRUE,
                          gap_after = NULL,
                          gap_size = 0.2,
-                         heatmap_colours = pals::ocean.balance(20)[2:19],
+                         heatmap_colours = pals::ocean.balance(20)[3:18],
                          flip = NULL,
                          shift = NULL,
                          shift_years = NULL,

@@ -29,7 +29,7 @@
 ##'   scale based on the anomalies. If any plotted values are outside of `scale_limits`
 ##'   then they are coloured grey.
 ##' @param heatmap_colours numeric vector of colours to use for the heatmap.
-##'   Default is `pals::ocean.balance(20)[2:19]`, which provides 18 colours.
+##'   Default is `pals::ocean.balance(20)[3:18]`, which provides 16 colours.
 ##' @param text_size numeric; size of text displayed in heatmap boxes (default: 3.5)
 ##' @param digits numeric number of decimal places to show for text values
 ##' @rdname plot_indices
@@ -55,7 +55,7 @@ plot_pacea_oisst_anomalies_heatmap_style <- function(dat,
                                                      return_results = FALSE,
                                                      scale_limits = NULL,
                                                      angle_year_labels = TRUE,
-                                                     heatmap_colours = pals::ocean.balance(20)[2:19],
+                                                     heatmap_colours = pals::ocean.balance(20)[3:18],
                                                      text_size = 3.5,
                                                      digits = 1){
 

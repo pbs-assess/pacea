@@ -27,7 +27,7 @@ plot_pacea_buoy_anomalies_single <- function(pacea_buoy_anomalies_list,
                                              return_results = FALSE,
                                              angle_year_labels = TRUE,
                                              scale_limits = NULL,
-                                             heatmap_colours = pals::ocean.balance(20)[2:19],
+                                             heatmap_colours = pals::ocean.balance(20)[3:18],
                                              text_size = 3.5,
                                              digits = 1){
 

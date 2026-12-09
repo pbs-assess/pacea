@@ -48,7 +48,9 @@ developing El Niño:
 
 Shades of blue represent La Niña conditions, grey represents neutral,
 and shades of red represent El Niño. See that the August 2026 value is
-0.4 deg C higher than for any previous August. Hence the concern.
+0.4 deg C higher than for any previous August. And 0.5 deg C higher for
+September. And October 2026 is the highest value on record for any month
+(despite peak values usually happening in Decembers). Hence the concern.
 (GitHub will not let the figure appear any wider here – see bigger
 version
 [here](https://pbs-assess.github.io/pacea/vignettes/ecosystem_summary_heatmaps.html#climatological-and-oceanographic-indices)).
@@ -357,7 +359,7 @@ example:
 
 ``` r
 oni
-#> # A tibble: 921 × 4
+#> # A tibble: 922 × 4
 #>     year month value anomaly
 #>    <dbl> <dbl> <dbl>   <dbl>
 #>  1  1950     1  25.0   -1.32
@@ -370,7 +372,7 @@ oni
 #>  8  1950     8  25.9   -0.57
 #>  9  1950     9  25.8   -0.56
 #> 10  1950    10  25.6   -0.62
-#> # ℹ 911 more rows
+#> # ℹ 912 more rows
 ```
 
 **What climatic and oceanographic indices are currently available, and
@@ -405,6 +407,7 @@ function.
 
 | pacea class | Description |
 |----|----|
+| `pacea_area` | An area such as a fisheries management area (sf object) |
 | `pacea_biomass`, `pacea_herring_biomass` | Biomass estimates for a species (tibble) |
 | `pacea_harbour_seals` | Harbour seal population estimates (tibble) |
 | `pacea_recruitment`, `pacea_herring_recruitment` | Recruitment estimates (tibble) |
