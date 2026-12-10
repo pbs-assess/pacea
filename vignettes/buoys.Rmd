@@ -32,6 +32,8 @@ library(tibble)  # Else prints all of a tibble
 library(ggplot2)
 ```
 
+**Check out the new (October 2026) [heatmap style plots](https://pbs-assess.github.io/pacea/vignettes/buoy_anomalies.html) that are especially useful**
+
 In pacea we include daily average sea surface temperature (SST) that we have calculated from
 measurement from `r nrow(buoy_metadata)` buoys in
 Canadian Pacific waters, yielding over 200,000 daily means.

@@ -5,6 +5,8 @@ Developers: for some general tips for writing good bullets see https://style.tid
 
 ## Updates by date
 
+* 2026-12-09 Update `buoy_sst` values and rerun the buoys vignettes.
+
 * 2026-12-08 Add `plot.pacea_area()` plotting function; make all spatial area objects of class
 `pacea_area`; replace `create_area_sf_polygon()` with `create_pacea_area()`;
 improve and simplify the spatial-areas vignette. Updated coastwide indices: `ao`, `mei`, `oni`, `pdo`, and `soi`,
