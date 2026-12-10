@@ -4,7 +4,7 @@ test_that("multiplication works", {
 
 test_that("ggplot plot for pacea.st objects work with various functions", {
   # download subsetted small size data
-  pdata <- get_pacea_data("test_surftemp", force = TRUE)
+  pdata <- safe_get_pacea_data("test_surftemp", force = TRUE)
   
   # numeric month
   expect_true(ggplot2::is_ggplot(plot(pdata, 
@@ -32,7 +32,7 @@ test_that("ggplot plot for pacea.st objects work with various functions", {
 
 test_that("geospatial plotting: test that stopifnot commands are working", {
   # download subsetted small size data
-  pdata <- get_pacea_data("test_surftemp", force = TRUE)
+  pdata <- safe_get_pacea_data("test_surftemp", force = TRUE)
   
   # wrong data type - not sf class (or pacea_st)
   expect_error(plot.pacea_st(npi_monthly))

@@ -5,7 +5,7 @@ test_that("multiplication works", {
 
 test_that("pacea_long function works", {
   # download subsetted small data
-  pdata <- get_pacea_data("test_surftemp", force = TRUE)
+  pdata <- safe_get_pacea_data("test_surftemp", force = TRUE)
   
   # convert to long format
   long_dat <- pacea_long(pdata)
@@ -17,7 +17,7 @@ test_that("pacea_long function works", {
 
 test_that("pacea_wide function works", {
   # download subsetted small data
-  pdata <- get_pacea_data("test_surftemp", force = TRUE)
+  pdata <- safe_get_pacea_data("test_surftemp", force = TRUE)
   
   # conver to long then wide format
   long_dat <- pacea_long(pdata)
@@ -29,7 +29,7 @@ test_that("pacea_wide function works", {
 
 test_that("pacea_wide errors work", {
   # download subsetted small data
-  pdata <- get_pacea_data("test_surftemp", force = TRUE)
+  pdata <- safe_get_pacea_data("test_surftemp", force = TRUE)
   
   # convert to long then wide format
   long_dat <- pacea_long(pdata)

@@ -25,7 +25,7 @@ test_that("Test internet connection: stop error is working", {
 
   expect_error(get_pacea_data("test_data_01", force = "testInternetError"))
 
-  dat1 <- get_pacea_data("test_data_01", force = TRUE)
+  dat1 <- safe_get_pacea_data("test_data_01", force = TRUE)
 
   expect_warning(get_pacea_data("test_data", update = TRUE, force = "testInternetError"))
 })
@@ -77,11 +77,11 @@ test_that("Download of test_data (version 2), and loading of cached test data 1:
   }
 
   data1_dir <- paste0(pacea_cache(), "/", "test_data_01.rds")
-  data1 <- get_pacea_data("test_data_01", force = TRUE)
+  data1 <- safe_get_pacea_data("test_data_01", force = TRUE)
 
   # data already exists
-  data1.1 <- get_pacea_data("test_data", force = TRUE) # no version number
-  data1.2 <- get_pacea_data("test_data_01", force = TRUE) # version number
+  data1.1 <- safe_get_pacea_data("test_data", force = TRUE) # no version number
+  data1.2 <- safe_get_pacea_data("test_data_01", force = TRUE) # version number
 
   expect_equal(file.exists(data1_dir), TRUE)
 
@@ -162,20 +162,20 @@ test_that("Download and update of test data (from version 1 to 2) successful", {
   data1_dir <- paste0(cache_dir, "/", "test_data_01.rds")
 
   # download test_data_01
-  data1 <- get_pacea_data("test_data_01", force = TRUE)
+  data1 <- safe_get_pacea_data("test_data_01", force = TRUE)
   expect_equal(file.exists(data1_dir), TRUE)
 
   # Update test_data using 'force = TRUE'
-  expect_message(data2 <- get_pacea_data("test_data", update = TRUE, force = TRUE),
+  expect_message(data2 <- safe_get_pacea_data("test_data", update = TRUE, force = TRUE),
                  "Data successfully updated and downloaded to local cache folder!")
 
   # data_2 directory
   data2_dir <- paste0(cache_dir, "/", "test_data_02.rds")
 
   # call test_data to ensure most recent version is in cache
-  data2.1 <- get_pacea_data("test_data")
+  data2.1 <- safe_get_pacea_data("test_data")
 
-  expect_warning(get_pacea_data("test_data", update = TRUE, force = TRUE),
+  expect_warning(safe_get_pacea_data("test_data", update = TRUE, force = TRUE),
                  "Most recent version of data already downloaded in cache folder!")
 
   # data1 deleted with data2 downloaded
