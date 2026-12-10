@@ -100,6 +100,14 @@ particular the anomalies in 2020 for both Entrance English Bay and South Georgia
 Strait are 0, because the climatology for 1991-2020 only includes the value for
 2020. 
 
+Doing the same plot but for **November** shows that SST is warmer than usual
+for all buoys (except two) in 2026, even before the ongoing El Niño fully makes it
+presence felt here:
+
+```{r, buoyanomaliesnov}
+plot(all_buoys_anomalies, month = 11)
+```
+
 ### Absolute SST's
 
 To show the actual monthly average SST's (rather than anomalies), again for the
