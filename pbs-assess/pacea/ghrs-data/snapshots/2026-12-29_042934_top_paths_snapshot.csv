@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/pbs-assess/pacea,17,12
+/pbs-assess/PACea,6,5
+/pbs-assess/pacea/blob/59e1e59d68237fad158688172608f6208778d2fe/data/soi.rda,3,3
+/pbs-assess/pacea/blob/c52586e6b531552e4f2b51b511fb01910a07ab36/data/ao.rda,3,3
+/pbs-assess/pacea/blob/main/talks/pacea-release-talk-dfo.pdf,3,3
+/pbs-assess/pacea/blob/main/talks/pacea-release-talk-uvic.pdf,3,3
+/pbs-assess/pacea/blob/5b7588b49666513e2b083e263d37d5af2994142f/data/oni.rda,2,2
+/pbs-assess/pacea/blob/95d69276ac8b67cce13f392f18766db06011390a/tests/testthat.R,2,2
+/pbs-assess/pacea/blob/bbb89248156d67f8dab6c7b302f493c07c1410f0/R/plot-with-uncertainty.R,2,2
+/pbs-assess/pacea/blob/dd357fa0e356b13336779ae15ecfaca6b865e970/tests/testthat.R,2,2
